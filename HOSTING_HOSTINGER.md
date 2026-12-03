@@ -96,6 +96,7 @@ The app never shows a blank 500. Problems return a clear JSON message, and `/api
 
 | Symptom | Fix |
 |---|---|
+| Hostinger page **"503 Service Unavailable — The server is temporarily busy"** | The Node process didn't start or hit the plan's limits. 1) Make sure **Entry file = `server.js`** and **Build command = `npm run build`**. 2) Open **Runtime logs** and look for `Castiel running on …` or `[castiel] Failed to start`. 3) Click **Running → Restart** (or redeploy). Old deployments can leave copies running that use up the plan's process limit. 4) If you deployed both `domain.com` and `www.domain.com` as separate apps, each one uses a process. Keep one and redirect the other. 5) Check hPanel → **Resource usage**. If processes/memory hit the red line, stop other Node apps or upgrade. |
 | `/api/health` → `ER_ACCESS_DENIED_ERROR` | Wrong `DB_USER`/`DB_PASSWORD`, or the user isn't assigned to the database. Re-check in hPanel → Databases. |
 | `/api/health` → `ECONNREFUSED` | `DB_HOST` must be **`127.0.0.1`**. Node resolves `localhost` to IPv6 `::1`, which Hostinger's MySQL user isn't granted. |
 | `/api/health` → `ER_BAD_DB_ERROR` | `DB_NAME` is wrong. Include the `u123456789_` prefix. |

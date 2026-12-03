@@ -1,9 +1,9 @@
 import { Router } from 'express';
 import bcrypt from 'bcryptjs';
 import multer from 'multer';
-import { query } from '../db.js';
-import { signToken, requireAdmin } from '../auth.js';
-import { collections, settingGroups, getCollection } from '../schema.js';
+import { query } from '../db.mjs';
+import { signToken, requireAdmin } from '../auth.mjs';
+import { collections, settingGroups, getCollection } from '../schema.mjs';
 
 const router = Router();
 

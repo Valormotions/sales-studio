@@ -2,8 +2,7 @@
   "name": "castiel-sales-studio",
   "version": "1.0.0",
   "private": true,
-  "description": "Castiel — sales agency website (React + Express + MySQL) with admin panel at /remote",
-  "type": "module",
+  "description": "Castiel \u2014 sales agency website (React + Express + MySQL) with admin panel at /remote",
   "main": "server.js",
   "engines": {
     "node": ">=18.18"
@@ -14,7 +13,7 @@
     "dev:web": "vite",
     "build": "vite build",
     "start": "node server.js",
-    "hash-password": "node scripts/hash-password.js"
+    "hash-password": "node scripts/hash-password.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^4.3.4",

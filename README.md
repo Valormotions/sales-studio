@@ -38,8 +38,9 @@ Tip: use `#book` as any button/link URL to open the Book-a-call form, `#how-it-w
 ## Project structure
 
 ```
-server.js              Express entry file (Hostinger "Entry file")
-server/                db pool, auth, admin schema, API routes
+server.js              Hostinger entry file (CommonJS loader, starts server/app.mjs)
+server/app.mjs         Express app
+server/                db pool, auth, admin schema, API routes (.mjs)
 src/site/              public website (React)
 src/admin/             admin panel at /remote (React, lazy-loaded)
 public/brand/          Castiel SVG logo, mark, brand card, sample client logos
