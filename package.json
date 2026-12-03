@@ -5,7 +5,7 @@
   "description": "Castiel \u2014 sales agency website (React + Express + MySQL) with admin panel at /remote",
   "main": "server.js",
   "engines": {
-    "node": ">=18.18"
+    "node": "22.x"
   },
   "scripts": {
     "dev": "concurrently -k -n api,web -c gray,blue \"node --watch server.js\" \"vite\"",
